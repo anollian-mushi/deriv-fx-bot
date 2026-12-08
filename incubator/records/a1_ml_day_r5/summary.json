@@ -1,23 +1,23 @@
 {
  "cost_table": "research/phase2/cost_by_hour.json",
- "data_end": "2026-12-04",
+ "data_end": "2026-12-07",
  "engine_fingerprint": "07972a6670389fbf4073996d47f1482bc5183e6ef3976a8fdfddf47f1d2348e5",
  "fingerprint": "0ea5db6d8e8b26d484f3fd6936f594e24239659f0b3857f5a68b26111bf2a840",
  "first_scored_day": "2026-11-01",
- "forward_days": 34,
+ "forward_days": 37,
  "id": "a1_ml_day_r5",
  "measured": {
-  "avg_commission": 0.0748,
-  "avg_loss": -0.581,
+  "avg_commission": 0.0745,
+  "avg_loss": -0.541,
   "avg_win": 0.941,
   "blocked_first_reason": {
    "max_positions": 3
   },
   "cost_gate_skips": 0,
-  "final_equity": 107.5,
+  "final_equity": 107.48,
   "kill_switch_fired": false,
   "max_drawdown_pct": 3.47,
-  "net_profit": 7.5,
+  "net_profit": 7.48,
   "open_profit": 0,
   "open_trades": 0,
   "per_pair": {
@@ -27,8 +27,8 @@
     "wins": 6
    },
    "frxGBPUSD": {
-    "net": 0.24,
-    "trades": 10,
+    "net": 0.22,
+    "trades": 11,
     "wins": 5
    },
    "frxUSDJPY": {
@@ -37,28 +37,28 @@
     "wins": 5
    }
   },
-  "profit_factor": 1.993,
+  "profit_factor": 1.988,
   "refused": {
    "expired": 3
   },
-  "signals": 32,
+  "signals": 33,
   "stops_moved": 0,
-  "trades": 29,
-  "win_rate_pct": 55.2
+  "trades": 30,
+  "win_rate_pct": 53.3
  },
  "registered": "2026-10-31",
  "stress_1_5x": {
-  "avg_commission": 0.1116,
-  "avg_loss": -0.615,
+  "avg_commission": 0.1111,
+  "avg_loss": -0.574,
   "avg_win": 0.899,
   "blocked_first_reason": {
    "max_positions": 3
   },
   "cost_gate_skips": 0,
-  "final_equity": 106.4,
+  "final_equity": 106.35,
   "kill_switch_fired": false,
   "max_drawdown_pct": 3.63,
-  "net_profit": 6.4,
+  "net_profit": 6.35,
   "open_profit": 0,
   "open_trades": 0,
   "per_pair": {
@@ -68,8 +68,8 @@
     "wins": 6
    },
    "frxGBPUSD": {
-    "net": -0.07,
-    "trades": 10,
+    "net": -0.12,
+    "trades": 11,
     "wins": 5
    },
    "frxUSDJPY": {
@@ -78,14 +78,14 @@
     "wins": 5
    }
   },
-  "profit_factor": 1.801,
+  "profit_factor": 1.79,
   "refused": {
    "expired": 3
   },
-  "signals": 32,
+  "signals": 33,
   "stops_moved": 0,
-  "trades": 29,
-  "win_rate_pct": 55.2
+  "trades": 30,
+  "win_rate_pct": 53.3
  },
  "symbols": [
   "frxEURUSD",
