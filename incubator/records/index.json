@@ -3,24 +3,24 @@
   "a1_ml_day_r5": {
    "exam": null,
    "first_scored_day": "2026-11-01",
-   "forward_days": 40,
+   "forward_days": 41,
    "measured": {
     "avg_loss": -0.541,
-    "avg_win": 0.867,
+    "avg_win": 0.849,
     "kill_switch_fired": false,
     "max_drawdown_pct": 3.47,
-    "net_profit": 8.9,
+    "net_profit": 10.25,
     "open_trades": 0,
     "per_pair": {
      "frxEURUSD": {
-      "net": 5.85,
-      "trades": 11,
-      "wins": 7
+      "net": 6.55,
+      "trades": 12,
+      "wins": 8
      },
      "frxGBPUSD": {
-      "net": 0.72,
-      "trades": 12,
-      "wins": 6
+      "net": 1.37,
+      "trades": 13,
+      "wins": 7
      },
      "frxUSDJPY": {
       "net": 2.33,
@@ -28,9 +28,9 @@
       "wins": 6
      }
     },
-    "profit_factor": 2.176,
-    "trades": 33,
-    "win_rate_pct": 57.6
+    "profit_factor": 2.354,
+    "trades": 35,
+    "win_rate_pct": 60.0
    },
    "registered": "2026-10-31",
    "rules": {
@@ -42,18 +42,18 @@
     "trades": false
    },
    "status": "active",
-   "stress_net": 7.64
+   "stress_net": 8.9
   },
   "f1_london_breakout_r5": {
    "exam": null,
    "first_scored_day": "2026-11-01",
-   "forward_days": 40,
+   "forward_days": 41,
    "measured": {
-    "avg_loss": -0.52,
+    "avg_loss": -0.517,
     "avg_win": 0.662,
     "kill_switch_fired": false,
     "max_drawdown_pct": 10.11,
-    "net_profit": -5.1,
+    "net_profit": -6.02,
     "open_trades": 0,
     "per_pair": {
      "frxEURUSD": {
@@ -62,19 +62,19 @@
       "wins": 7
      },
      "frxGBPUSD": {
-      "net": -1.62,
-      "trades": 20,
+      "net": -2.16,
+      "trades": 21,
       "wins": 7
      },
      "frxUSDJPY": {
-      "net": -1.1,
-      "trades": 15,
+      "net": -1.48,
+      "trades": 16,
       "wins": 5
      }
     },
-    "profit_factor": 0.712,
-    "trades": 53,
-    "win_rate_pct": 35.8
+    "profit_factor": 0.676,
+    "trades": 55,
+    "win_rate_pct": 34.5
    },
    "registered": "2026-10-31",
    "rules": {
@@ -86,29 +86,29 @@
     "trades": false
    },
    "status": "active",
-   "stress_net": -6.95
+   "stress_net": -7.92
   },
   "f3_trend_pullback_4h_r5": {
    "exam": null,
    "first_scored_day": "2026-11-01",
-   "forward_days": 40,
+   "forward_days": 41,
    "measured": {
     "avg_loss": -1.018,
-    "avg_win": 1.055,
+    "avg_win": 1.743,
     "kill_switch_fired": false,
     "max_drawdown_pct": 5.91,
-    "net_profit": 2.36,
-    "open_trades": 2,
+    "net_profit": 1.88,
+    "open_trades": 0,
     "per_pair": {
      "frxEURUSD": {
-      "net": 1.75,
-      "trades": 1,
-      "wins": 1
+      "net": 3.89,
+      "trades": 2,
+      "wins": 2
      },
      "frxGBPUSD": {
-      "net": -1.57,
-      "trades": 2,
-      "wins": 1
+      "net": 1.15,
+      "trades": 3,
+      "wins": 2
      },
      "frxUSDJPY": {
       "net": -3.16,
@@ -116,9 +116,9 @@
       "wins": 0
      }
     },
-    "profit_factor": 0.415,
-    "trades": 7,
-    "win_rate_pct": 28.6
+    "profit_factor": 1.369,
+    "trades": 9,
+    "win_rate_pct": 44.4
    },
    "registered": "2026-10-31",
    "rules": {
@@ -130,12 +130,12 @@
     "trades": false
    },
    "status": "active",
-   "stress_net": 2.02
+   "stress_net": 1.55
   },
   "f9_eur_gbp_convergence_r5": {
    "exam": null,
    "first_scored_day": "2026-11-01",
-   "forward_days": 40,
+   "forward_days": 41,
    "measured": {
     "avg_loss": -1.597,
     "avg_win": 2.95,
@@ -179,19 +179,19 @@
   "i13_morning_overnight_v1": {
    "exam": null,
    "first_scored_day": "2026-11-01",
-   "forward_days": 40,
+   "forward_days": 41,
    "measured": {
     "avg_loss": -1.179,
-    "avg_win": 0.59,
+    "avg_win": 0.865,
     "kill_switch_fired": false,
     "max_drawdown_pct": 8.91,
-    "net_profit": -3.89,
-    "open_trades": 1,
+    "net_profit": -4.24,
+    "open_trades": 0,
     "per_pair": {
      "frxEURUSD": {
-      "net": -4.71,
-      "trades": 3,
-      "wins": 0
+      "net": -2.47,
+      "trades": 4,
+      "wins": 1
      },
      "frxGBPUSD": {
       "net": -1.58,
@@ -204,9 +204,9 @@
       "wins": 1
      }
     },
-    "profit_factor": 0.313,
-    "trades": 13,
-    "win_rate_pct": 38.5
+    "profit_factor": 0.55,
+    "trades": 14,
+    "win_rate_pct": 42.9
    },
    "registered": "2026-10-31",
    "rules": {
@@ -218,12 +218,12 @@
     "trades": false
    },
    "status": "active",
-   "stress_net": -4.29
+   "stress_net": -4.64
   },
   "tjr_m1_5m_be_v1": {
    "exam": null,
    "first_scored_day": "2026-11-09",
-   "forward_days": 32,
+   "forward_days": 33,
    "measured": {
     "avg_loss": -0.903,
     "avg_win": 1.253,
@@ -295,6 +295,6 @@
    "stress_net": 2.73
   }
  },
- "data_end": "2026-12-10",
+ "data_end": "2026-12-11",
  "engine_fingerprint": "07972a6670389fbf4073996d47f1482bc5183e6ef3976a8fdfddf47f1d2348e5"
 }
