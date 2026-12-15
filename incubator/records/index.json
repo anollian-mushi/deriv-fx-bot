@@ -3,13 +3,13 @@
   "a1_ml_day_r5": {
    "exam": null,
    "first_scored_day": "2026-11-01",
-   "forward_days": 41,
+   "forward_days": 44,
    "measured": {
     "avg_loss": -0.541,
-    "avg_win": 0.849,
+    "avg_win": 0.821,
     "kill_switch_fired": false,
     "max_drawdown_pct": 3.47,
-    "net_profit": 10.25,
+    "net_profit": 10.49,
     "open_trades": 0,
     "per_pair": {
      "frxEURUSD": {
@@ -23,14 +23,14 @@
       "wins": 7
      },
      "frxUSDJPY": {
-      "net": 2.33,
-      "trades": 10,
-      "wins": 6
+      "net": 2.57,
+      "trades": 11,
+      "wins": 7
      }
     },
-    "profit_factor": 2.354,
-    "trades": 35,
-    "win_rate_pct": 60.0
+    "profit_factor": 2.386,
+    "trades": 36,
+    "win_rate_pct": 61.1
    },
    "registered": "2026-10-31",
    "rules": {
@@ -42,29 +42,29 @@
     "trades": false
    },
    "status": "active",
-   "stress_net": 8.9
+   "stress_net": 9.09
   },
   "f1_london_breakout_r5": {
    "exam": null,
    "first_scored_day": "2026-11-01",
-   "forward_days": 41,
+   "forward_days": 44,
    "measured": {
     "avg_loss": -0.517,
-    "avg_win": 0.662,
+    "avg_win": 0.669,
     "kill_switch_fired": false,
     "max_drawdown_pct": 10.11,
-    "net_profit": -6.02,
+    "net_profit": -4.55,
     "open_trades": 0,
     "per_pair": {
      "frxEURUSD": {
-      "net": -2.38,
-      "trades": 18,
-      "wins": 7
+      "net": -1.83,
+      "trades": 19,
+      "wins": 8
      },
      "frxGBPUSD": {
-      "net": -2.16,
-      "trades": 21,
-      "wins": 7
+      "net": -1.24,
+      "trades": 22,
+      "wins": 8
      },
      "frxUSDJPY": {
       "net": -1.48,
@@ -72,9 +72,9 @@
       "wins": 5
      }
     },
-    "profit_factor": 0.676,
-    "trades": 55,
-    "win_rate_pct": 34.5
+    "profit_factor": 0.755,
+    "trades": 57,
+    "win_rate_pct": 36.8
    },
    "registered": "2026-10-31",
    "rules": {
@@ -86,12 +86,12 @@
     "trades": false
    },
    "status": "active",
-   "stress_net": -7.92
+   "stress_net": -6.53
   },
   "f3_trend_pullback_4h_r5": {
    "exam": null,
    "first_scored_day": "2026-11-01",
-   "forward_days": 41,
+   "forward_days": 44,
    "measured": {
     "avg_loss": -1.018,
     "avg_win": 1.743,
@@ -135,7 +135,7 @@
   "f9_eur_gbp_convergence_r5": {
    "exam": null,
    "first_scored_day": "2026-11-01",
-   "forward_days": 41,
+   "forward_days": 44,
    "measured": {
     "avg_loss": -1.597,
     "avg_win": 2.95,
@@ -179,7 +179,7 @@
   "i13_morning_overnight_v1": {
    "exam": null,
    "first_scored_day": "2026-11-01",
-   "forward_days": 41,
+   "forward_days": 44,
    "measured": {
     "avg_loss": -1.179,
     "avg_win": 0.865,
@@ -223,7 +223,7 @@
   "tjr_m1_5m_be_v1": {
    "exam": null,
    "first_scored_day": "2026-11-09",
-   "forward_days": 33,
+   "forward_days": 36,
    "measured": {
     "avg_loss": -0.903,
     "avg_win": 1.253,
@@ -295,6 +295,6 @@
    "stress_net": 2.73
   }
  },
- "data_end": "2026-12-11",
+ "data_end": "2026-12-14",
  "engine_fingerprint": "07972a6670389fbf4073996d47f1482bc5183e6ef3976a8fdfddf47f1d2348e5"
 }
