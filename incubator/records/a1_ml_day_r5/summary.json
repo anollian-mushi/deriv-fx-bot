@@ -1,23 +1,23 @@
 {
  "cost_table": "research/phase2/cost_by_hour.json",
- "data_end": "2026-12-16",
+ "data_end": "2026-12-17",
  "engine_fingerprint": "07972a6670389fbf4073996d47f1482bc5183e6ef3976a8fdfddf47f1d2348e5",
  "fingerprint": "0ea5db6d8e8b26d484f3fd6936f594e24239659f0b3857f5a68b26111bf2a840",
  "first_scored_day": "2026-11-01",
- "forward_days": 46,
+ "forward_days": 47,
  "id": "a1_ml_day_r5",
  "measured": {
-  "avg_commission": 0.0759,
-  "avg_loss": -0.521,
-  "avg_win": 0.793,
+  "avg_commission": 0.076,
+  "avg_loss": -0.586,
+  "avg_win": 0.79,
   "blocked_first_reason": {
    "max_positions": 3
   },
   "cost_gate_skips": 0,
-  "final_equity": 110.43,
+  "final_equity": 109.59,
   "kill_switch_fired": false,
   "max_drawdown_pct": 3.47,
-  "net_profit": 10.43,
+  "net_profit": 9.59,
   "open_profit": 0,
   "open_trades": 0,
   "per_pair": {
@@ -27,38 +27,38 @@
     "wins": 8
    },
    "frxGBPUSD": {
-    "net": 1.37,
-    "trades": 13,
-    "wins": 7
+    "net": 2.08,
+    "trades": 14,
+    "wins": 8
    },
    "frxUSDJPY": {
-    "net": 2.51,
-    "trades": 13,
+    "net": 0.96,
+    "trades": 14,
     "wins": 8
    }
   },
-  "profit_factor": 2.334,
+  "profit_factor": 2.023,
   "refused": {
    "expired": 3
   },
-  "signals": 41,
+  "signals": 43,
   "stops_moved": 0,
-  "trades": 38,
-  "win_rate_pct": 60.5
+  "trades": 40,
+  "win_rate_pct": 60.0
  },
  "registered": "2026-10-31",
  "stress_1_5x": {
-  "avg_commission": 0.113,
-  "avg_loss": -0.555,
-  "avg_win": 0.751,
+  "avg_commission": 0.1132,
+  "avg_loss": -0.619,
+  "avg_win": 0.748,
   "blocked_first_reason": {
    "max_positions": 3
   },
   "cost_gate_skips": 0,
-  "final_equity": 108.94,
+  "final_equity": 108.04,
   "kill_switch_fired": false,
   "max_drawdown_pct": 3.63,
-  "net_profit": 8.94,
+  "net_profit": 8.04,
   "open_profit": 0,
   "open_trades": 0,
   "per_pair": {
@@ -68,24 +68,24 @@
     "wins": 8
    },
    "frxGBPUSD": {
-    "net": 0.96,
-    "trades": 13,
-    "wins": 7
+    "net": 1.63,
+    "trades": 14,
+    "wins": 8
    },
    "frxUSDJPY": {
-    "net": 1.93,
-    "trades": 13,
+    "net": 0.36,
+    "trades": 14,
     "wins": 8
    }
   },
-  "profit_factor": 2.073,
+  "profit_factor": 1.812,
   "refused": {
    "expired": 3
   },
-  "signals": 41,
+  "signals": 43,
   "stops_moved": 0,
-  "trades": 38,
-  "win_rate_pct": 60.5
+  "trades": 40,
+  "win_rate_pct": 60.0
  },
  "symbols": [
   "frxEURUSD",

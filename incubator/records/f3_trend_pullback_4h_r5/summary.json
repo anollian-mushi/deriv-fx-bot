@@ -1,10 +1,10 @@
 {
  "cost_table": "research/phase2/cost_by_hour.json",
- "data_end": "2026-12-16",
+ "data_end": "2026-12-17",
  "engine_fingerprint": "07972a6670389fbf4073996d47f1482bc5183e6ef3976a8fdfddf47f1d2348e5",
  "fingerprint": "bd17ae2181ec6f5d41762810927c144ae56871092f6d71434dac628afbffbc5a",
  "first_scored_day": "2026-11-01",
- "forward_days": 46,
+ "forward_days": 47,
  "id": "f3_trend_pullback_4h_r5",
  "measured": {
   "avg_commission": 0.0738,
@@ -12,15 +12,15 @@
   "avg_win": 1.743,
   "blocked_first_reason": {
    "max_positions": 2,
-   "outside_entry_window": 3
+   "outside_entry_window": 4
   },
   "cost_gate_skips": 0,
-  "final_equity": 101.88,
+  "final_equity": 101.61,
   "kill_switch_fired": false,
   "max_drawdown_pct": 5.91,
-  "net_profit": 1.88,
-  "open_profit": 0,
-  "open_trades": 0,
+  "net_profit": 1.61,
+  "open_profit": -0.27,
+  "open_trades": 1,
   "per_pair": {
    "frxEURUSD": {
     "net": 3.89,
@@ -42,7 +42,7 @@
   "refused": {
    "expired": 5
   },
-  "signals": 14,
+  "signals": 16,
   "stops_moved": 0,
   "trades": 9,
   "win_rate_pct": 44.4
@@ -54,15 +54,15 @@
   "avg_win": 1.708,
   "blocked_first_reason": {
    "max_positions": 2,
-   "outside_entry_window": 3
+   "outside_entry_window": 4
   },
   "cost_gate_skips": 0,
-  "final_equity": 101.55,
+  "final_equity": 101.23,
   "kill_switch_fired": false,
   "max_drawdown_pct": 6.11,
-  "net_profit": 1.55,
-  "open_profit": 0,
-  "open_trades": 0,
+  "net_profit": 1.23,
+  "open_profit": -0.32,
+  "open_trades": 1,
   "per_pair": {
    "frxEURUSD": {
     "net": 3.82,
@@ -84,7 +84,7 @@
   "refused": {
    "expired": 5
   },
-  "signals": 14,
+  "signals": 16,
   "stops_moved": 0,
   "trades": 9,
   "win_rate_pct": 44.4
