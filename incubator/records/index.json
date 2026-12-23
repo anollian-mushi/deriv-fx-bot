@@ -3,7 +3,7 @@
   "a1_ml_day_r5": {
    "exam": null,
    "first_scored_day": "2026-11-01",
-   "forward_days": 51,
+   "forward_days": 52,
    "measured": {
     "avg_loss": -0.586,
     "avg_win": 0.788,
@@ -47,34 +47,34 @@
   "f1_london_breakout_r5": {
    "exam": null,
    "first_scored_day": "2026-11-01",
-   "forward_days": 51,
+   "forward_days": 52,
    "measured": {
-    "avg_loss": -0.508,
+    "avg_loss": -0.515,
     "avg_win": 0.695,
     "kill_switch_fired": false,
     "max_drawdown_pct": 10.11,
-    "net_profit": -5.69,
+    "net_profit": -7.55,
     "open_trades": 0,
     "per_pair": {
      "frxEURUSD": {
-      "net": -2.4,
-      "trades": 23,
+      "net": -3.07,
+      "trades": 24,
       "wins": 9
      },
      "frxGBPUSD": {
-      "net": -1.71,
-      "trades": 27,
+      "net": -2.4,
+      "trades": 28,
       "wins": 9
      },
      "frxUSDJPY": {
-      "net": -1.58,
-      "trades": 18,
+      "net": -2.08,
+      "trades": 19,
       "wins": 6
      }
     },
-    "profit_factor": 0.746,
-    "trades": 68,
-    "win_rate_pct": 35.3
+    "profit_factor": 0.688,
+    "trades": 71,
+    "win_rate_pct": 33.8
    },
    "registered": "2026-10-31",
    "rules": {
@@ -86,12 +86,12 @@
     "trades": false
    },
    "status": "active",
-   "stress_net": -8.0
+   "stress_net": -9.92
   },
   "f3_trend_pullback_4h_r5": {
    "exam": null,
    "first_scored_day": "2026-11-01",
-   "forward_days": 51,
+   "forward_days": 52,
    "measured": {
     "avg_loss": -1.085,
     "avg_win": 1.56,
@@ -135,7 +135,7 @@
   "f9_eur_gbp_convergence_r5": {
    "exam": null,
    "first_scored_day": "2026-11-01",
-   "forward_days": 51,
+   "forward_days": 52,
    "measured": {
     "avg_loss": -1.597,
     "avg_win": 2.95,
@@ -179,7 +179,7 @@
   "i13_morning_overnight_v1": {
    "exam": null,
    "first_scored_day": "2026-11-01",
-   "forward_days": 51,
+   "forward_days": 52,
    "measured": {
     "avg_loss": -1.179,
     "avg_win": 0.776,
@@ -223,7 +223,7 @@
   "tjr_m1_5m_be_v1": {
    "exam": null,
    "first_scored_day": "2026-11-09",
-   "forward_days": 43,
+   "forward_days": 44,
    "measured": {
     "avg_loss": -0.939,
     "avg_win": 1.255,
@@ -295,6 +295,6 @@
    "stress_net": 3.77
   }
  },
- "data_end": "2026-12-21",
+ "data_end": "2026-12-22",
  "engine_fingerprint": "07972a6670389fbf4073996d47f1482bc5183e6ef3976a8fdfddf47f1d2348e5"
 }
