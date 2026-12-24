@@ -1,23 +1,23 @@
 {
  "cost_table": "research/phase2/cost_by_hour.json",
- "data_end": "2026-12-22",
+ "data_end": "2026-12-23",
  "engine_fingerprint": "07972a6670389fbf4073996d47f1482bc5183e6ef3976a8fdfddf47f1d2348e5",
  "fingerprint": "e2188755c22739276c7e52586249343131e7ce0df79eea944923959dbe5f8ea4",
  "first_scored_day": "2026-11-01",
- "forward_days": 52,
+ "forward_days": 53,
  "id": "f1_london_breakout_r5",
  "measured": {
-  "avg_commission": 0.07,
+  "avg_commission": 0.0701,
   "avg_loss": -0.515,
-  "avg_win": 0.695,
+  "avg_win": 0.67,
   "blocked_first_reason": {
    "max_positions": 16
   },
   "cost_gate_skips": 0,
-  "final_equity": 92.45,
+  "final_equity": 92.53,
   "kill_switch_fired": false,
   "max_drawdown_pct": 10.11,
-  "net_profit": -7.55,
+  "net_profit": -7.47,
   "open_profit": 0,
   "open_trades": 0,
   "per_pair": {
@@ -32,33 +32,33 @@
     "wins": 9
    },
    "frxUSDJPY": {
-    "net": -2.08,
-    "trades": 19,
-    "wins": 6
+    "net": -2.0,
+    "trades": 20,
+    "wins": 7
    }
   },
-  "profit_factor": 0.688,
+  "profit_factor": 0.692,
   "refused": {
    "expired": 14
   },
-  "signals": 85,
+  "signals": 86,
   "stops_moved": 0,
-  "trades": 71,
-  "win_rate_pct": 33.8
+  "trades": 72,
+  "win_rate_pct": 34.7
  },
  "registered": "2026-10-31",
  "stress_1_5x": {
-  "avg_commission": 0.1038,
+  "avg_commission": 0.1039,
   "avg_loss": -0.543,
-  "avg_win": 0.65,
+  "avg_win": 0.626,
   "blocked_first_reason": {
    "max_positions": 17
   },
   "cost_gate_skips": 0,
-  "final_equity": 90.08,
+  "final_equity": 90.12,
   "kill_switch_fired": false,
-  "max_drawdown_pct": 11.72,
-  "net_profit": -9.92,
+  "max_drawdown_pct": 11.91,
+  "net_profit": -9.88,
   "open_profit": 0,
   "open_trades": 0,
   "per_pair": {
@@ -73,19 +73,19 @@
     "wins": 9
    },
    "frxUSDJPY": {
-    "net": -2.79,
-    "trades": 19,
-    "wins": 6
+    "net": -2.75,
+    "trades": 20,
+    "wins": 7
    }
   },
-  "profit_factor": 0.611,
+  "profit_factor": 0.613,
   "refused": {
    "expired": 14
   },
-  "signals": 85,
+  "signals": 86,
   "stops_moved": 0,
-  "trades": 71,
-  "win_rate_pct": 33.8
+  "trades": 72,
+  "win_rate_pct": 34.7
  },
  "symbols": [
   "frxEURUSD",
