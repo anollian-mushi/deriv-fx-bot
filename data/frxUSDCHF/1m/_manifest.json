@@ -1,5 +1,7 @@
 {
- "closed_days": [],
+ "closed_days": [
+  "2026-12-25"
+ ],
  "days": {
   "2026-04-28": {
    "candles": 1440,
